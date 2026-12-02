@@ -139,7 +139,7 @@ Writing about software engineering, the thinking behind the code, and the system
 
 
 ## 📊 GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=mobolajii&show_icons=true&theme=radical)
+![Your GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=mobolajii&show_icons=true&theme=radical)
 
 
 ## Connect with me
