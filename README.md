@@ -38,9 +38,9 @@
 
 - AI-powered applications and agentic workflows
 - Event-driven systems and streaming backends
-- E-commerce, order management and promotion systems
-- APIs, GraphQL and distributed microservices
-- Cloud-native applications on AWS and GCP
+- Order management and promotion systems
+- GraphQL APIs and distributed microservices on AWS and GCP
+
 
 
 
