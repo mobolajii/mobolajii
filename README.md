@@ -13,7 +13,7 @@
 
 
 
-<p align='center'><img src='https://github.com/user-attachments/assets/a905e546-fe87-414f-aa66-fc77fe44f32b' width='400' alt='Animated woman typing at a keyboard, then waving and saying hi' /></p>
+<p align='center'><img src='https://raw.githubusercontent.com/mobolajii/mobolajii/main/coding-woman-animation.gif' width='400' alt='Animated woman typing at a keyboard, then waving and saying hi' /></p>
 
 
 
